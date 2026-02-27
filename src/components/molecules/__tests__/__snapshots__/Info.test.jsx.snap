@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Info snapshot: dengan daftar todo campuran 1`] = `
+<div
+  class="flex justify-between font-bold"
+>
+  <div
+    class="flex gap-2 justify-center items-center"
+  >
+    <p
+      class="text-(--blue) text-sm "
+    >
+      Belum Selesai
+    </p>
+    <div
+      class="bg-(--blue) dark:bg-(--base-gray-400) rounded-2xl text-(--base-gray-100) text-sm px-2.5"
+    >
+      2
+    </div>
+  </div>
+  <div
+    class="flex gap-2 justify-center items-center"
+  >
+    <p
+      class="text-(--purple) text-sm"
+    >
+      Selesai
+    </p>
+    <div
+      class="bg-(--purple) dark:bg-(--base-gray-400) rounded-2xl text-(--base-gray-100) text-sm px-2.5 "
+    >
+      1
+       de 
+      3
+    </div>
+  </div>
+</div>
+`;

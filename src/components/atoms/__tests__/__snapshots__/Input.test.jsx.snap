@@ -1,0 +1,19 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Input snapshot: dengan semua props diisi 1`] = `
+<input
+  class="w-full rounded-md border border-(--base-gray-300) dark:border-black bg-white dark:bg-(--base-gray-600) px-3 py-2.5  text-(--base-gray-700) dark:text-white focus:outline-none focus:ring-1 focus:ring-(--blue) focus:border-transparent"
+  data-testid="title-input"
+  placeholder="Tambah Tugas Baru"
+  type="text"
+  value="Belajar Testing"
+/>
+`;
+
+exports[`Input snapshot: tampilan default (tanpa props) 1`] = `
+<input
+  class="w-full rounded-md border border-(--base-gray-300) dark:border-black bg-white dark:bg-(--base-gray-600) px-3 py-2.5  text-(--base-gray-700) dark:text-white focus:outline-none focus:ring-1 focus:ring-(--blue) focus:border-transparent"
+  placeholder=""
+  type="text"
+/>
+`;
